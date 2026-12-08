@@ -2,6 +2,10 @@
 
 **AI Code Reviewer** is a full-stack web application that provides intelligent, automated code review feedback powered by Groq, Gemini, and OpenAI. Upload or paste your code and receive structured feedback on bugs, code quality, performance, security, and best practices — all with an intuitive dark-themed interface.
 
+
+**Live at** : https://kumar-kanike.github.io/code-reviewer/
+
+
 ## 🚀 Features
 
 - **Multi-Provider AI**: Groq (Llama 3.3 70B — free tier), Gemini 2.0 Flash, and GPT-4o Mini with automatic fallback chain.
